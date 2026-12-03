@@ -27,8 +27,8 @@ Best Track Manuscript Award at IEEE ISCAS 2022. Code of the second paper:
 
 ### Public repositories
 
-The repositories below are projects from my university years at Sapienza (2019 – 2023), kept as they
-were.
+The repositories below are earlier projects, mostly from my university years at Sapienza
+(2019 – 2023), kept as they were.
 
 [LinkedIn](https://www.linkedin.com/in/ChristianBrignone) ·
 [Google Scholar](https://scholar.google.com/citations?user=iWi3BqsAAAAJ)
